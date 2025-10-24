@@ -1,0 +1,14 @@
+[project]
+name = "session-5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.46.0",
+    "mcp[cli]>=1.18.0",
+    "pylint>=4.0.2",
+    "python-dotenv>=1.1.1",
+    "pydantic>=2.0.0",
+    "loguru>=0.7.0",
+]
